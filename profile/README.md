@@ -2,7 +2,7 @@
 
 ## Workflow
 
-
+``` mermaid
 flowchart LR
     A["1. DATA ACQUISITION<br/>Drone imagery"]
 
@@ -26,7 +26,7 @@ flowchart LR
     C1 --> D
     C2 --> D
     D --> E --> F
-
+```
 
 ## Main Repos
 
