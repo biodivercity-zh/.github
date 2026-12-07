@@ -3,29 +3,28 @@
 ## Workflow
 
 ``` mermaid
-flowchart LR
-    A["1. DATA ACQUISITION<br/>Drone imagery"]
+flowchart TB
+    subgraph ROW1[" "]
+        direction LR
+        A["1. DATA ACQUISITION<br/>Drone imagery"]
+        B["2. PHOTOGRAMMETRY<br/>WebODM<br/>3D point cloud"]
+        C["3. PRE-PROCESSING<br/>Automated & manual cloud cleaning<br/>Spatial alignment<br/>Data preparation"]
+        D["4. ANNOTATION & SEGMENTATION<br/>Manual annotation<br/>ML-based segmentation"]
+        A --> B --> C --> D
+    end
 
-    A1["2. PHOTOGRAMMETRY<br/>WebODM<br/>→ 3D point cloud"]
+    subgraph ROW2[" "]
+        direction LR
+        E["5. POST-PROCESSING<br/>Segmentation refinement<br/>Gaussian Splatting"]
+        F["6. QUANTIFICATION & QUALIFICATION<br/>Area · Volume · Abundance<br/>Diversity · Class composition<br/>Invasive species assessment"]
+        G["7. OUTPUT & VISUALIZATION<br/>Assessment report<br/>Maps & statistics<br/>3D model visualization"]
+        E --> F --> G
+    end
 
-    B["3. PRE-PROCESSING<br/>Automated cloud cleaning<br/>Manual cloud cleaning<br/>Spatial alignment<br/>Data preparation"]
+    D --> E
 
-    C1["4a. MANUAL ANNOTATION<br/>Manual point cloud<br/>annotation & classification"]
-
-    C2["4b. ML-BASED SEGMENTATION<br/>Model-based segmentation<br/>Annotation & classification"]
-
-    D["5. POST-PROCESSING<br/>Segmentation refinement<br/>Gaussian Splatting<br/>Result refinement"]
-
-    E["6. QUANTIFICATION & QUALIFICATION<br/>Area · Volume · Abundance<br/>Diversity · Class composition<br/>Invasive species assessment"]
-
-    F["7. OUTPUT & VISUALIZATION<br/>Assessment report<br/>Maps & statistics<br/>3D model visualization"]
-
-    A --> A1 --> B
-    B --> C1
-    B --> C2
-    C1 --> D
-    C2 --> D
-    D --> E --> F
+    style ROW1 fill:none,stroke:none
+    style ROW2 fill:none,stroke:none
 ```
 
 ## Main Repos
