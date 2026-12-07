@@ -2,7 +2,7 @@
 
 ## Main Repos
 
-- Logs
+- [Logs](./Logs)
 - Meetings
 - Finance
 - Legal
