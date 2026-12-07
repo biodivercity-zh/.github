@@ -3,7 +3,7 @@
 ## Main Repos
 
 - [Logs](https://github.com/biodivercity-zh/Logs)
-- Meetings
+- [Meetings](https://github.com/biodivercity-zh/Meetings)
 - Finance
 - Legal
 
