@@ -49,7 +49,7 @@ The project is developed collaboratively, with each team member contributing acr
 | Team Member | Role | Areas of Contribution |
 |---|---|---|
 | **Joel** | Research, Communications & Partnerships | - Biodiversity research and scientific background<br>- Client acquisition and external relations<br>- Stakeholder communication and external meetings<br>- Data acquisition and coordination<br>- White paper development and documentation |
-| **Timo** | Data Science & Technical Development | - End-to-end assessment pipeline development<br>- Workflow design and implementation<br>- Machine learning and data science<br>- 3D point-cloud processing and GIS integration<br>- Gaussian Splatting and segmentation refinement<br>- Quantitative and qualitative assessment |
+| **Timo** | Technical Development & Analysis | - End-to-end assessment pipeline development<br>- Workflow design and implementation<br>- Machine learning and data science<br>- 3D point-cloud processing and GIS integration<br>- Gaussian Splatting and segmentation refinement<br>- Integration of quantitative and qualitative assessment |
 | **Noé** | Digital Infrastructure & User Experience | - GitHub organization setup and access management<br>- Technical and cloud infrastructure<br>- Support for technical development<br>- User interface and experience development<br>- Client-facing presentation of results<br>- Website development and maintenance |
 
 **Collaboration:** Data acquisition, external meetings, technical development and other project activities may involve multiple team members. Responsibilities are flexible and evolve with the project.
