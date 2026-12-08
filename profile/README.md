@@ -9,7 +9,7 @@ Description
 - Finance
 - Legal
 
-## Tech - Workflow
+## Development - Workflow
 
 ``` mermaid
 flowchart LR
