@@ -41,11 +41,19 @@ flowchart LR
 
 ## Team & Responsibilities
 
-| Team Member | Role | Responsibilities |
+
+## Team & Responsibilities
+
+The project is developed collaboratively, with each team member contributing across different areas. The responsibilities below highlight each member's primary focus and are not exclusive.
+
+| Team Member | Role | Areas of Contribution |
 |---|---|---|
-| **Joel** | Research, Communications & Partnerships | **Research:** Biodiversity research and scientific background. **External Relations:** Client acquisition, stakeholder communication and external meetings. **Data Acquisition:** Coordination and collection of project data. **Documentation:** White paper development and project communication. |
-| **Timo** | Data Science & Technical Development | **Pipeline Development:** Design and implementation of the end-to-end assessment workflow. **Machine Learning & Data Science:** Model development, segmentation and analytical methods. **3D & GIS Processing:** Point-cloud processing, spatial alignment and integration of GIS data. **Analysis & Outputs:** Gaussian Splatting, segmentation refinement, and practical implementation of quantitative and qualitative assessments. |
-| **Noé** | Digital Infrastructure & User Experience | **Project Infrastructure:** GitHub organization setup, repository administration and access management. **Technical Infrastructure:** Potential cloud infrastructure management and support for technical development. **User Experience & Presentation:** Future development of user interfaces and client-facing presentation of assessment results. **Web Presence:** Website development and maintenance. |
+| **Joel** | Research, Communications & Partnerships | - Biodiversity research and scientific background<br>- Client acquisition and external relations<br>- Stakeholder communication and external meetings<br>- Data acquisition and coordination<br>- White paper development and documentation |
+| **Timo** | Data Science & Technical Development | - End-to-end assessment pipeline development<br>- Workflow design and implementation<br>- Machine learning and data science<br>- 3D point-cloud processing and GIS integration<br>- Gaussian Splatting and segmentation refinement<br>- Quantitative and qualitative assessment |
+| **Noé** | Digital Infrastructure & User Experience | - GitHub organization setup and access management<br>- Technical and cloud infrastructure<br>- Support for technical development<br>- User interface and experience development<br>- Client-facing presentation of results<br>- Website development and maintenance |
+
+**Collaboration:** Data acquisition, external meetings, technical development and other project activities may involve multiple team members. Responsibilities are flexible and evolve with the project.
+
 
 
 #### Old Documentation on Notion
