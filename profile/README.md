@@ -14,10 +14,10 @@ Description
 ``` mermaid
 flowchart LR
     A["1. DATA ACQUISITION<br/>Drone imagery"]
-    A1["2. 3D point cloud<br/>WebODM<br/>→ Photogrammetry, WebODM"]
+    A1["2. 3D POINT CLOUD<br/>Photogrammetry · WebODM"]
     B["3. PRE-PROCESSING<br/>Automated cloud cleaning<br/>Manual cloud cleaning<br/>Spatial alignment<br/>Data preparation"]
 
-    subgraph S4["4. ANNOTATION & SEGMENTATION"]
+    subgraph S[" "]
         direction TB
         C1["4a. MANUAL ANNOTATION<br/>Manual point cloud<br/>annotation & classification"]
         C2["4b.1 ML-BASED ANNOTATION<br/>Model-based image segmentation<br/>Label prediction"]
@@ -34,7 +34,10 @@ flowchart LR
     B --> C2
     C1 --> D
     C3 --> D
+
     D --> E --> F
+
+    style S fill:none,stroke:none
 ```
 
 ### 1. Data Acquisition
