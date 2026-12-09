@@ -17,6 +17,7 @@ The project is built around three interconnected pillars: **Research & Methodolo
 
 ``` mermaid
 flowchart TB
+%%{init: {"flowchart": {"nodeSpacing": 15, "rankSpacing": 25}}}%%
     A["GREEN ASSESSMENT<br/>PROJECT DEVELOPMENT"]
 
     subgraph P1["1. RESEARCH & METHODOLOGY"]
