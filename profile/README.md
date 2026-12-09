@@ -65,13 +65,13 @@ Description
 
 The project is developed collaboratively, with each team member contributing across different areas. The responsibilities below highlight each member's primary focus and are not exclusive.
 
-| Team Member | Role | Areas of Contribution |
+| Team Member | Role | Responsibilities |
 |---|---|---|
-| **Joel** | Research, Communications & Partnerships | - Biodiversity research and scientific background<br>- Client acquisition and external relations<br>- Stakeholder communication and external meetings<br>- Data acquisition and coordination<br>- White paper development and documentation |
+| **Joel** | Literature Research, Communications & Partnerships | - Biodiversity research and scientific background<br>- Client acquisition and external relations<br>- Stakeholder communication and external meetings<br>- Data acquisition and coordination<br>- White paper development and documentation |
 | **Timo** | Technical Development & Analysis | - End-to-end assessment pipeline development<br>- Workflow design and implementation<br>- Machine learning and data science<br>- 3D point-cloud processing<br>- Integration of relevant GIS related information<br>- Integration of quantitative and qualitative assessment|
 | **Noé** | Digital Infrastructure & User Experience | - GitHub organization setup and access management<br>- Technical and cloud infrastructure<br>- Support for technical development<br>- User interface and experience development<br>- Client-facing presentation of results<br>- Website development and maintenance |
 
-**Collaboration:** Data acquisition, external meetings, technical development and other project activities may involve multiple team members. Responsibilities are flexible and evolve with the project.
+**Collaboration:** Data acquisition, research, external meetings, technical development and other project activities may involve multiple team members. Responsibilities are flexible and evolve with the project.
 
 
 #### Old Documentation on Notion
