@@ -42,7 +42,7 @@ flowchart LR
 
 ### 1. Data Acquisition
 Description
-### 2. Photogrammetry
+### 2. 3D Point Cloud
 Description
 ### 3. Pre-Processing
 Description
