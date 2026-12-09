@@ -1,3 +1,5 @@
+> **Note:** This GitHub page is currently a draft and work in progress. Its structure and content are preliminary and subject to change as the project evolves and team members contribute.
+
 # Project Name
 
 Description
@@ -9,7 +11,60 @@ Description
 - Finance
 - Legal
 
-## Development - Workflow
+## Project Development Framework
+
+The project is built around three interconnected pillars: **Research & Methodology**, **Technical Development**, and **Digital Product & Infrastructure**. Scientific knowledge informs the technical pipeline, while digital infrastructure and user-facing tools turn the results into a practical, integrated Green Assessment solution.
+
+``` mermaid
+flowchart TB
+    A["GREEN ASSESSMENT<br/>PROJECT DEVELOPMENT"]
+
+    subgraph P1["1. RESEARCH & METHODOLOGY"]
+        direction TB
+        B1["Literature Review & Biodiversity Research"]
+        B2["Identification of Relevant Indicators"]
+        B3["Quantification Methods & Assessment Framework"]
+        B1 --> B2 --> B3
+    end
+
+    subgraph P2["2. TECHNICAL DEVELOPMENT"]
+        direction TB
+        C1["Pipeline Architecture & Workflow Design"]
+        C2["Data Processing, GIS & Machine Learning"]
+        C3["Automation & Pipeline Integration"]
+        C4["Testing, Validation & Refinement"]
+        C1 --> C2 --> C3 --> C4
+    end
+
+    subgraph P3["3. DIGITAL PRODUCT & INFRASTRUCTURE"]
+        direction TB
+        D1["IT Infrastructure & Data Management"]
+        D2["Cloud Infrastructure & Deployment"]
+        D3["User Interface & Experience"]
+        D4["Website & Client-Facing Visualization"]
+        D1 --> D2 --> D3 --> D4
+    end
+
+    E["INTEGRATION & COLLABORATION<br/>Combining scientific knowledge, technical implementation<br/>and digital product development"]
+
+    F["GREEN ASSESSMENT SOLUTION<br/>Automated assessment pipeline · Biodiversity metrics<br/>Visualizations · Client-ready outputs"]
+
+    A --> B1
+    A --> C1
+    A --> D1
+
+    B3 --> E
+    C4 --> E
+    D4 --> E
+    E --> F
+
+    B3 -. "Scientific requirements" .-> C2
+    C4 -. "Technical outputs & requirements" .-> D3
+```
+
+## Technical Workflow
+
+Overview of the end-to-end assessment pipeline, from drone data acquisition and 3D processing to automated segmentation, biodiversity quantification and final outputs. Serves as a guide for pipeline development and integration.
 
 ``` mermaid
 flowchart LR
