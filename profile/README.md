@@ -10,6 +10,9 @@ Description
 - [Meetings](https://github.com/biodivercity-zh/Meetings)
 - Finance
 - Legal
+  
+## External Links
+Whitepaper: https://www.overleaf.com/project/6b13bea929f1a4a3123140dc
 
 ## Project Development Framework
 
